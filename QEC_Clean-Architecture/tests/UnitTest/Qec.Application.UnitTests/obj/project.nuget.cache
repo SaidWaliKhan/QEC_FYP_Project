@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "tZPmOHm1jiI=",
+  "dgSpecHash": "Ie5R5vzNSYM=",
   "success": true,
-  "projectFilePath": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/tests/UnitTest/Qec.Application.UnitTests/Qec.Application.UnitTests.csproj",
+  "projectFilePath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/tests/UnitTest/Qec.Application.UnitTests/Qec.Application.UnitTests.csproj",
   "expectedPackageFiles": [
     "/home/said-wali-ayyan/.nuget/packages/coverlet.collector/6.0.4/coverlet.collector.6.0.4.nupkg.sha512",
     "/home/said-wali-ayyan/.nuget/packages/microsoft.codecoverage/17.14.1/microsoft.codecoverage.17.14.1.nupkg.sha512",

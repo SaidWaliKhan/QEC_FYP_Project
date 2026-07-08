@@ -953,11 +953,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/tests/UnitTest/Qec.Application.UnitTests/Qec.Application.UnitTests.csproj",
+      "projectUniqueName": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/tests/UnitTest/Qec.Application.UnitTests/Qec.Application.UnitTests.csproj",
       "projectName": "Qec.Application.UnitTests",
-      "projectPath": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/tests/UnitTest/Qec.Application.UnitTests/Qec.Application.UnitTests.csproj",
+      "projectPath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/tests/UnitTest/Qec.Application.UnitTests/Qec.Application.UnitTests.csproj",
       "packagesPath": "/home/said-wali-ayyan/.nuget/packages/",
-      "outputPath": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/tests/UnitTest/Qec.Application.UnitTests/obj/",
+      "outputPath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/tests/UnitTest/Qec.Application.UnitTests/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/said-wali-ayyan/.nuget/NuGet/NuGet.Config"
@@ -973,8 +973,8 @@
         "net10.0": {
           "targetAlias": "net10.0",
           "projectReferences": {
-            "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Application/Qec.Application.csproj": {
-              "projectPath": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Application/Qec.Application.csproj"
+            "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Application/Qec.Application.csproj": {
+              "projectPath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Application/Qec.Application.csproj"
             }
           }
         }

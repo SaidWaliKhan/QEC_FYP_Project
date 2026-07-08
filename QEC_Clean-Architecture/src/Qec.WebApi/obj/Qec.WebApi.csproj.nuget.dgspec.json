@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.WebApi/Qec.WebApi.csproj": {}
+    "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.WebApi/Qec.WebApi.csproj": {}
   },
   "projects": {
-    "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Application/Qec.Application.csproj": {
+    "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Application/Qec.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Application/Qec.Application.csproj",
+        "projectUniqueName": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Application/Qec.Application.csproj",
         "projectName": "Qec.Application",
-        "projectPath": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Application/Qec.Application.csproj",
+        "projectPath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Application/Qec.Application.csproj",
         "packagesPath": "/home/said-wali-ayyan/.nuget/packages/",
-        "outputPath": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Application/obj/",
+        "outputPath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Application/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/said-wali-ayyan/.nuget/NuGet/NuGet.Config"
@@ -27,8 +27,8 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Domain/Qec.Domain.csproj": {
-                "projectPath": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Domain/Qec.Domain.csproj"
+              "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Domain/Qec.Domain.csproj": {
+                "projectPath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Domain/Qec.Domain.csproj"
               }
             }
           }
@@ -342,14 +342,14 @@
         }
       }
     },
-    "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Domain/Qec.Domain.csproj": {
+    "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Domain/Qec.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Domain/Qec.Domain.csproj",
+        "projectUniqueName": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Domain/Qec.Domain.csproj",
         "projectName": "Qec.Domain",
-        "projectPath": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Domain/Qec.Domain.csproj",
+        "projectPath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Domain/Qec.Domain.csproj",
         "packagesPath": "/home/said-wali-ayyan/.nuget/packages/",
-        "outputPath": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Domain/obj/",
+        "outputPath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Domain/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/said-wali-ayyan/.nuget/NuGet/NuGet.Config"
@@ -676,14 +676,14 @@
         }
       }
     },
-    "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Infrastructure/Qec.Infrastructure.csproj": {
+    "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Infrastructure/Qec.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Infrastructure/Qec.Infrastructure.csproj",
+        "projectUniqueName": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Infrastructure/Qec.Infrastructure.csproj",
         "projectName": "Qec.Infrastructure",
-        "projectPath": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Infrastructure/Qec.Infrastructure.csproj",
+        "projectPath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Infrastructure/Qec.Infrastructure.csproj",
         "packagesPath": "/home/said-wali-ayyan/.nuget/packages/",
-        "outputPath": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Infrastructure/obj/",
+        "outputPath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Infrastructure/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/said-wali-ayyan/.nuget/NuGet/NuGet.Config"
@@ -699,8 +699,8 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Application/Qec.Application.csproj": {
-                "projectPath": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Application/Qec.Application.csproj"
+              "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Application/Qec.Application.csproj": {
+                "projectPath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Application/Qec.Application.csproj"
               }
             }
           }
@@ -1014,14 +1014,14 @@
         }
       }
     },
-    "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.WebApi/Qec.WebApi.csproj": {
+    "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.WebApi/Qec.WebApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.WebApi/Qec.WebApi.csproj",
+        "projectUniqueName": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.WebApi/Qec.WebApi.csproj",
         "projectName": "Qec.WebApi",
-        "projectPath": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.WebApi/Qec.WebApi.csproj",
+        "projectPath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.WebApi/Qec.WebApi.csproj",
         "packagesPath": "/home/said-wali-ayyan/.nuget/packages/",
-        "outputPath": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.WebApi/obj/",
+        "outputPath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.WebApi/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/said-wali-ayyan/.nuget/NuGet/NuGet.Config"
@@ -1037,11 +1037,11 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Application/Qec.Application.csproj": {
-                "projectPath": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Application/Qec.Application.csproj"
+              "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Application/Qec.Application.csproj": {
+                "projectPath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Application/Qec.Application.csproj"
               },
-              "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Infrastructure/Qec.Infrastructure.csproj": {
-                "projectPath": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Infrastructure/Qec.Infrastructure.csproj"
+              "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Infrastructure/Qec.Infrastructure.csproj": {
+                "projectPath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Infrastructure/Qec.Infrastructure.csproj"
               }
             }
           }

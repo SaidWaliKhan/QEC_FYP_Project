@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Domain/Qec.Domain.csproj",
+      "projectUniqueName": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Domain/Qec.Domain.csproj",
       "projectName": "Qec.Domain",
-      "projectPath": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Domain/Qec.Domain.csproj",
+      "projectPath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Domain/Qec.Domain.csproj",
       "packagesPath": "/home/said-wali-ayyan/.nuget/packages/",
-      "outputPath": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Domain/obj/",
+      "outputPath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Domain/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/said-wali-ayyan/.nuget/NuGet/NuGet.Config"

@@ -50,11 +50,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/QecWebApp.UI/QecWebApp.UI.csproj",
+      "projectUniqueName": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/QecWebApp.UI/QecWebApp.UI.csproj",
       "projectName": "QecWebApp.UI",
-      "projectPath": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/QecWebApp.UI/QecWebApp.UI.csproj",
+      "projectPath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/QecWebApp.UI/QecWebApp.UI.csproj",
       "packagesPath": "/home/said-wali-ayyan/.nuget/packages/",
-      "outputPath": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/QecWebApp.UI/obj/",
+      "outputPath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/QecWebApp.UI/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/said-wali-ayyan/.nuget/NuGet/NuGet.Config"

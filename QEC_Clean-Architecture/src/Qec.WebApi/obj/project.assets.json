@@ -141,11 +141,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.WebApi/Qec.WebApi.csproj",
+      "projectUniqueName": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.WebApi/Qec.WebApi.csproj",
       "projectName": "Qec.WebApi",
-      "projectPath": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.WebApi/Qec.WebApi.csproj",
+      "projectPath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.WebApi/Qec.WebApi.csproj",
       "packagesPath": "/home/said-wali-ayyan/.nuget/packages/",
-      "outputPath": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.WebApi/obj/",
+      "outputPath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.WebApi/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/said-wali-ayyan/.nuget/NuGet/NuGet.Config"
@@ -161,11 +161,11 @@
         "net10.0": {
           "targetAlias": "net10.0",
           "projectReferences": {
-            "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Application/Qec.Application.csproj": {
-              "projectPath": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Application/Qec.Application.csproj"
+            "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Application/Qec.Application.csproj": {
+              "projectPath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Application/Qec.Application.csproj"
             },
-            "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Infrastructure/Qec.Infrastructure.csproj": {
-              "projectPath": "/home/said-wali-ayyan/Desktop/QEC_Clean-Architecture/src/Qec.Infrastructure/Qec.Infrastructure.csproj"
+            "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Infrastructure/Qec.Infrastructure.csproj": {
+              "projectPath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean-Architecture/src/Qec.Infrastructure/Qec.Infrastructure.csproj"
             }
           }
         }
