@@ -1,4 +1,4 @@
-namespace Qec.Domain.Entities.cs;
+namespace Qec.Domain.Entities;
 
 public class DocumentSubmitted
 {

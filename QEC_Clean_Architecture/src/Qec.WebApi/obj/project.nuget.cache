@@ -1,10 +1,16 @@
 {
   "version": 2,
-  "dgSpecHash": "Mb6kFf5To0M=",
+  "dgSpecHash": "wpSd0oognKk=",
   "success": true,
   "projectFilePath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean_Architecture/src/Qec.WebApi/Qec.WebApi.csproj",
   "expectedPackageFiles": [
+    "/home/said-wali-ayyan/.nuget/packages/mediatr/14.0.0/mediatr.14.0.0.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/mediatr.contracts/2.0.1/mediatr.contracts.2.0.1.nupkg.sha512",
     "/home/said-wali-ayyan/.nuget/packages/microsoft.aspnetcore.openapi/10.0.9/microsoft.aspnetcore.openapi.10.0.9.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/microsoft.identitymodel.abstractions/8.14.0/microsoft.identitymodel.abstractions.8.14.0.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/microsoft.identitymodel.jsonwebtokens/8.14.0/microsoft.identitymodel.jsonwebtokens.8.14.0.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/microsoft.identitymodel.logging/8.14.0/microsoft.identitymodel.logging.8.14.0.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/microsoft.identitymodel.tokens/8.14.0/microsoft.identitymodel.tokens.8.14.0.nupkg.sha512",
     "/home/said-wali-ayyan/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512"
   ],
   "logs": [

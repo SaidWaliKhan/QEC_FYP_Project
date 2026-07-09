@@ -1,4 +1,4 @@
-using Qec.Domain.Entities.cs;
+using Qec.Domain.Entities;
 
 namespace Qec.Domain.Entities;
 

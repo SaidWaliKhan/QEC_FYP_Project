@@ -1,4 +1,4 @@
-using Qec.Domain.Entities.cs;
+using Qec.Domain.Entities;
 using Qec.Domain.Enums.Roles;
 
 namespace Qec.Domain.Entities;

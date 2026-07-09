@@ -1,5 +1,3 @@
-using System.Runtime.CompilerServices;
-using Qec.Domain.Entities.cs;
 using Qec.Domain.Enums.Gender;
 using Qec.Domain.Enums.Roles;
 

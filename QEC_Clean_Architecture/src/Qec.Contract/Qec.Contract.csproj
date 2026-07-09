@@ -6,4 +6,9 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+    <ItemGroup>
+    <ProjectReference Include="..\Qec.Application\Qec.Application.csproj" />
+    <ProjectReference Include="..\Qec.Domain\Qec.Domain.csproj" />
+  </ItemGroup>
+
 </Project>
