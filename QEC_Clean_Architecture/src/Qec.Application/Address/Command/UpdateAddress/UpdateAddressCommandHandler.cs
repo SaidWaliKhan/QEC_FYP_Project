@@ -1,14 +1,14 @@
 using MediatR;
+using Qec.Application.Common.Interface.ICacheService;
 using Qec.Application.Common.Result;
 using Qec.Domain.Repository.IAddressRepository;
 
 namespace Qec.Application.Address.Command;
-public class UpdateAddressCommandHandler(IAddressRepository addressRepository) : IRequestHandler<UpdateAddressCommand, Result<bool>>
+public class UpdateAddressCommandHandler(IAddressRepository addressRepository, ICacheService cacheService) : IRequestHandler<UpdateAddressCommand, Result<bool>>
 {
     public async Task<Result<bool>> Handle(UpdateAddressCommand request, CancellationToken cancellationToken)
     {
-        var address = await addressRepository
-        .GetAddressByOrgAndId(request.Dto.OrganizationId, request.Dto.Id);
+        var address = await addressRepository.GetAddressByOrgAndId(request.Dto.OrganizationId, request.Dto.Id);
 
         if (address == null)
         {
@@ -18,6 +18,15 @@ public class UpdateAddressCommandHandler(IAddressRepository addressRepository) :
         address.City = request.Dto.City;
         address.Country = request.Dto.Country;
         address.StreetNo = request.Dto.StreetNo;
+
+        var cachedKey = $"address:{request.Dto.OrganizationId}:address";
+        await cacheService.RemoveAsync(cachedKey, cancellationToken);
+
+        await addressRepository.SaveChangesInAddressTable();
+
+        return Result<bool>.Ok(true);
+
+
         
     }
 }
