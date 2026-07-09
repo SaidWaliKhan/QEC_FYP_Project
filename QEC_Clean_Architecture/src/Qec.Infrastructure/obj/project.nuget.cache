@@ -1,9 +1,14 @@
 {
   "version": 2,
-  "dgSpecHash": "RRCPxUOwj3M=",
+  "dgSpecHash": "nk8x1rnFQBg=",
   "success": true,
   "projectFilePath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean_Architecture/src/Qec.Infrastructure/Qec.Infrastructure.csproj",
   "expectedPackageFiles": [
+    "/home/said-wali-ayyan/.nuget/packages/fluentvalidation/12.1.1/fluentvalidation.12.1.1.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/fluentvalidation.dependencyinjectionextensions/12.1.1/fluentvalidation.dependencyinjectionextensions.12.1.1.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/mapster/10.0.10/mapster.10.0.10.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/mapster.core/10.0.10/mapster.core.10.0.10.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/mapster.dependencyinjection/10.0.10/mapster.dependencyinjection.10.0.10.nupkg.sha512",
     "/home/said-wali-ayyan/.nuget/packages/mediatr/14.0.0/mediatr.14.0.0.nupkg.sha512",
     "/home/said-wali-ayyan/.nuget/packages/mediatr.contracts/2.0.1/mediatr.contracts.2.0.1.nupkg.sha512",
     "/home/said-wali-ayyan/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.0/microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",
