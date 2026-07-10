@@ -19,6 +19,7 @@ public class CreateOnlineAssessmentCommandHandler(IOrganizationRepository organi
 
         var assessmentDto = request.Dto.CreateAssessment;
         var mcqsDto = request.Dto.Mcqs;
+        
         var newAssessment = new Domain.Entities.Assessment(
             assessmentDto.AssessmentTitle,
             assessmentDto.ClassId,
