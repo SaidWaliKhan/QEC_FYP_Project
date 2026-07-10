@@ -1,4 +1,4 @@
-namespace Qec.Application.Address.DTO;
+namespace Qec.Application.Address.DTOs;
 
 public record AddressResponseDto(
     int Id,

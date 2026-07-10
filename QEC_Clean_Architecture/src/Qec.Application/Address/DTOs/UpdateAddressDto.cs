@@ -1,6 +1,7 @@
-namespace Qec.Application.Address.DTO;
+namespace Qec.Application.Address.DTOs;
 
-public record AddressDto(
+public record UpdateAddressDto(
+    int Id,
     int OrganizationId,
     string City,
     string Country,

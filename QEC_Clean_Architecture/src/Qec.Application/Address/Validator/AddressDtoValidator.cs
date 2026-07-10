@@ -1,5 +1,5 @@
 using FluentValidation;
-using Qec.Application.Address.DTO;
+using Qec.Application.Address.DTOs;
 
 namespace Qec.Application.Address.Validator;
 

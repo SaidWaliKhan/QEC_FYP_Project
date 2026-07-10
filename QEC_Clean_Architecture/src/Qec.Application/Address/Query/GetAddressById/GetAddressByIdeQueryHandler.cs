@@ -1,6 +1,6 @@
 using MapsterMapper;
 using MediatR;
-using Qec.Application.Address.DTO;
+using Qec.Application.Address.DTOs;
 using Qec.Application.Common.Interface.ICacheService;
 using Qec.Application.Common.Result;
 using Qec.Domain.Repository.IAddressRepository;

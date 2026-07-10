@@ -12,6 +12,7 @@ public class McqQuestion
         string optionD,
         OptionType correctOption
         )
+        
     {
         OptionA = optionA;
         OptionB = optionB;
