@@ -16,9 +16,8 @@ public class DocumentSubmitted
 
     private DocumentSubmitted() { }
 
+
     public int Id { get; set; }
-
-
     public int DocumentTemplateId { get; set; }
     public DocumentTemplate DocumentTemplate { get; set; } = null!;
     public int SubmittedByUserId { get; set; }
