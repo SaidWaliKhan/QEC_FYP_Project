@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Qec.WebApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a52680c09d0f0234b32d294ec4820e20c8dd41fd")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c6f018f10fb5db8751c2d5b2bef89a5e8eb2a987")]
 [assembly: System.Reflection.AssemblyProductAttribute("Qec.WebApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Qec.WebApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
