@@ -2,6 +2,7 @@ using Microsoft.Extensions.Caching.Distributed;
 using Newtonsoft.Json;
 using Qec.Application.Common.Interface.ICacheService;
 
+namespace Qec.Infrastructure.Caching;
 public class RedisCacheService(IDistributedCache distributedCache) : ICacheService
 {
     // Get 
