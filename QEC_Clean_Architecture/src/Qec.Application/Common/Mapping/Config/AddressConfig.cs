@@ -1,9 +1,9 @@
 using Mapster;
-using Qec.Application.Address.DTO;
+using Qec.Application.Address.DTOs;
 
 namespace Qec.Application.Common.Mapping.Config;
 
-public class AssessmentConfig : IRegister
+public class AddressConfig : IRegister
 {
     public void Register(TypeAdapterConfig config)
     {

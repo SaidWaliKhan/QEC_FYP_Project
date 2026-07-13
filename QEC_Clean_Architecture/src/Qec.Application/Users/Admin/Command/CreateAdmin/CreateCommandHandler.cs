@@ -30,7 +30,7 @@ public class CreateCommandHandler(IUserRepository repository, IJwtToken jwtToken
         var hashedPassword = passwordHasher.Hash(request.Dto.Password);
         var user = new User(request.Dto.Name, request.Dto.Email, hashedPassword, Role.Admin, request.Dto.Gender, request.Dto.PhoneNumber);
         var newUser = await repository.AddAsync(user);
-        var admin = new Domain.Entities.cs.Admin(newUser.Id, request.Dto.EmployeeId, request.Dto.Qualification);
+        var admin = new Domain.Entities.Admin(newUser.Id, request.Dto.EmployeeId, request.Dto.Qualification);
         UserBehaviors.AttachAdmin(newUser, admin);
         UserBehaviors.AssignOrganizationId(newUser, request.Dto.OrganizationId);
         organization.AddUsersToOrganization(user);

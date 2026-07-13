@@ -29,7 +29,7 @@ public class CreateFacultyCommandHandler(IUserRepository repository, IJwtToken j
         var hashedPassword = passwordHasher.Hash(request.Dto.Password);
         var user = new User(request.Dto.Name, request.Dto.Email, hashedPassword, Role.Faculty, request.Dto.Gender, request.Dto.PhoneNumber);
         var newUser = await repository.AddAsync(user);
-        var faculty = new Domain.Entities.cs.Faculty(newUser.Id, request.Dto.EmployeeId, request.Dto.Qualification);
+        var faculty = new Domain.Entities.Faculty(newUser.Id, request.Dto.EmployeeId, request.Dto.Qualification);
         UserBehaviors.AttachFaculty(newUser, faculty);
         UserBehaviors.AssignOrganizationId(newUser, organization.Id);
         await repository.SaveChangesInUserTable();
