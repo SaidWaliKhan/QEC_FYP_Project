@@ -5,4 +5,5 @@ public enum FeedbackFor
 {
     Faculty,
     Student,
+    Organization
 }
