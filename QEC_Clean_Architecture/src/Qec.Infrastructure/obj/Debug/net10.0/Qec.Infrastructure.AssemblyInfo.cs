@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Qec.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+01488c825b57e359e4faead508a0daf5f4685594")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8d8235dd10c75c7b87f4f244f1af20eecf433b7c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Qec.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Qec.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

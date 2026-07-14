@@ -12,13 +12,13 @@ public class FileExtraction(IPdfTextExtractor pdfTextExtractor, IOcrExtractionSe
             var text = await pdfTextExtractor.ExtractTextAsync(stream);
             if (!string.IsNullOrWhiteSpace(text))
                 return text;
+        }
 
-            stream.Position = 0;
-            var buffer = ((MemoryStream)stream).ToArray();
+        stream.Position = 0;
+        using var memoryStream = new MemoryStream();
+        await stream.CopyToAsync(memoryStream);
+        var buffer = memoryStream.ToArray();
 
         return await ocrExtractionService.ExtractTextAsync(buffer, "eng");
-        }
-        var buff = ((MemoryStream)stream).ToArray();
-        return await ocrExtractionService.ExtractTextAsync(buff, "eng");
     }
 }
