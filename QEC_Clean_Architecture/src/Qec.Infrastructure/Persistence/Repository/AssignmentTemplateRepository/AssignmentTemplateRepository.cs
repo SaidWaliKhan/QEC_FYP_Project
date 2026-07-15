@@ -3,7 +3,7 @@ using Qec.Domain.Entities;
 using Qec.Domain.Repository.IAssignmentTemplateRepository;
 using Qec.Infrastructure.Persistence.Data;
 
-namespace Qec.Infrastructure.Persistence.Repository.AssignmenttemplateRepository;
+namespace Qec.Infrastructure.Persistence.Repository.AssignmentTemplateRepository;
 public class AssignmentTemplateRepository(ApplicationDbContext db) : IAssignmentTemplateRepository
 {
     public async Task<AssignmentTemplate?> GetAssignmentTemplate(int organizationId, int assignmentTemplateId)
