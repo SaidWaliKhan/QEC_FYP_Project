@@ -6,6 +6,7 @@ using Microsoft.IdentityModel.Tokens;
 using Qec.Application.Common.Interface.ICurrentUser;
 using Qec.Application.DependencyInjection;
 using Qec.Infrastructure.DependencyInjection;
+using Qec.WebApi.Services.CurrentUser;
 
 namespace Qec.WebApi.DependecyInjection;
 
