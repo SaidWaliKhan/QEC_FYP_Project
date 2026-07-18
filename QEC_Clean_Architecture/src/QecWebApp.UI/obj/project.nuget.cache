@@ -1,10 +1,26 @@
 {
   "version": 2,
-  "dgSpecHash": "XwVNIIJ2EMw=",
+  "dgSpecHash": "OcctRKzca5g=",
   "success": true,
   "projectFilePath": "/home/said-wali-ayyan/Desktop/QEC_FYP_Project/QEC_Clean_Architecture/src/QecWebApp.UI/QecWebApp.UI.csproj",
   "expectedPackageFiles": [
-    "/home/said-wali-ayyan/.nuget/packages/microsoft.aspnetcore.app.internal.assets/10.0.9/microsoft.aspnetcore.app.internal.assets.10.0.9.nupkg.sha512"
+    "/home/said-wali-ayyan/.nuget/packages/fluentvalidation/12.1.1/fluentvalidation.12.1.1.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/fluentvalidation.dependencyinjectionextensions/12.1.1/fluentvalidation.dependencyinjectionextensions.12.1.1.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/mapster/10.0.10/mapster.10.0.10.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/mapster.core/10.0.10/mapster.core.10.0.10.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/mapster.dependencyinjection/10.0.10/mapster.dependencyinjection.10.0.10.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/mediatr/14.0.0/mediatr.14.0.0.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/mediatr.contracts/2.0.1/mediatr.contracts.2.0.1.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/microsoft.aspnetcore.app.internal.assets/10.0.9/microsoft.aspnetcore.app.internal.assets.10.0.9.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/microsoft.identitymodel.abstractions/8.17.0/microsoft.identitymodel.abstractions.8.17.0.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/microsoft.identitymodel.jsonwebtokens/8.17.0/microsoft.identitymodel.jsonwebtokens.8.17.0.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/microsoft.identitymodel.logging/8.17.0/microsoft.identitymodel.logging.8.17.0.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/microsoft.identitymodel.tokens/8.17.0/microsoft.identitymodel.tokens.8.17.0.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/opencvsharp4/4.11.0.20250507/opencvsharp4.4.11.0.20250507.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/sdcb.paddleinference/3.0.1/sdcb.paddleinference.3.0.1.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/sdcb.paddleocr/3.0.1/sdcb.paddleocr.3.0.1.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/system.identitymodel.tokens.jwt/8.17.0/system.identitymodel.tokens.jwt.8.17.0.nupkg.sha512",
+    "/home/said-wali-ayyan/.nuget/packages/yamldotnet/16.3.0/yamldotnet.16.3.0.nupkg.sha512"
   ],
   "logs": []
 }

@@ -1,6 +1,5 @@
 using System.Text;
 using System.Threading.RateLimiting;
-using Grpc.Core;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
 using Qec.Application.Common.Interface.ICurrentUser;
