@@ -2290,6 +2290,7 @@
           "Mapster": "10.0.10",
           "Mapster.DependencyInjection": "10.0.10",
           "MediatR": "14.0.0",
+          "Microsoft.Extensions.DependencyInjection": "10.0.2",
           "Qec.Domain": "1.0.0"
         },
         "compile": {
